@@ -1,0 +1,41 @@
+# Gradle / Kotlin
+.gradle/
+.kotlin/
+/build
+/app/build
+/ui/build
+/core/*/build
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+
+# IDE
+*.iml
+/.idea/
+
+# Local machine configuration
+/local.properties
+
+# Local AI tooling and OpenSpec planning artifacts (not part of the app)
+/.claude/
+/openspec/
+
+# Signing secrets
+*.jks
+*.keystore
+*.p12
+
+# Build outputs and distributables
+*.apk
+*.aab
+/dist/
+
+# Local debugging artifacts
+*.log
+guard_debug.log
+screenshot_*.png
+
+# OS
+.DS_Store
+Thumbs.db

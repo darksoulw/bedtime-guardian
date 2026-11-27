@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_description">可选增强：让早睡守卫更快发现受管应用进入前台，并能自动返回桌面。不读取你的输入内容。</string>
+</resources>
